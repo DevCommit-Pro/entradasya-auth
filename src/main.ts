@@ -8,7 +8,7 @@ async function bootstrap() {
   app.enableShutdownHooks();
   await app.listen(
     app.get(ConfigService).getOrThrow<number>('PORT'),
-    '127.0.0.1',
+    '0.0.0.0',
   );
 }
 await bootstrap();
