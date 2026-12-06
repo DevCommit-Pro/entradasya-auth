@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+*.md
+node_modules/
+dist/
+coverage/
+test/
+src/**/*.spec.ts
+vitest.config*.ts
+.oxlintrc.json
+.prettierrc
+*.log
+.vscode/
+.idea/
