@@ -9,7 +9,7 @@ RUN bun run build \
     && rm -rf node_modules \
     && bun install --production --frozen-lockfile
 
-FROM gcr.io/distroless/nodejs22-debian12:nonroot AS prod
+FROM gcr.io/distroless/nodejs22-debian13:nonroot AS prod
 WORKDIR /app
 ENV NODE_ENV=production PORT=4001
 COPY --from=builder --chown=nonroot:nonroot /app/package.json ./package.json
