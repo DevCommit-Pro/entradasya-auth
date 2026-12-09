@@ -14,3 +14,7 @@ vitest.config*.ts
 *.log
 .vscode/
 .idea/
+*.key
+*.pem
+**/*.key
+**/*.pem
